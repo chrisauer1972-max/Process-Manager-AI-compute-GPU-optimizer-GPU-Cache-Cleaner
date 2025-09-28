@@ -1,0 +1,27 @@
+{
+  "LOW_PRIORITY_PROGRAMS": [
+    "msedge.exe",
+    "chrome.exe",
+    "firefox.exe",
+    "spotify.exe",
+    "discord.exe",
+    "steam.exe",
+    "steamwebhelper.exe",
+    "notepad.exe",
+    "calculator.exe",
+    "mspaint.exe",
+    "winword.exe",
+    "excel.exe",
+    "powerpnt.exe",
+    "code.exe",
+    "devenv.exe"
+  ],
+  "SLEEP_APPS": [
+    "slack.exe",
+    "skype.exe",
+    "teams.exe",
+    "zoom.exe",
+    "whatsapp.exe",
+    "telegram.exe"
+  ]
+}

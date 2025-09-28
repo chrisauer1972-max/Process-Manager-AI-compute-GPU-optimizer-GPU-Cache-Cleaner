@@ -1,0 +1,58 @@
+{
+  "LOW_PRIORITY_PROGRAMS": [
+    "msedge.exe",
+    "chrome.exe",
+    "firefox.exe",
+    "spotify.exe",
+    "discord.exe",
+    "steam.exe",
+    "steamwebhelper.exe",
+    "notepad.exe",
+    "calculator.exe",
+    "mspaint.exe",
+    "winword.exe",
+    "excel.exe",
+    "powerpnt.exe",
+    "code.exe",
+    "devenv.exe"
+  ],
+  "SLEEP_APPS": [
+    "slack.exe",
+    "skype.exe",
+    "teams.exe",
+    "zoom.exe",
+    "whatsapp.exe",
+    "telegram.exe",
+    "spotify.exe",
+    "discord.exe"
+  ],
+  "GAMING_PRIORITY_APPS": [
+    "game.exe",
+    "steam.exe",
+    "origin.exe",
+    "uplay.exe",
+    "epicgameslauncher.exe",
+    "battlenet.exe"
+  ],
+  "PRODUCTIVITY_APPS": [
+    "winword.exe",
+    "excel.exe",
+    "powerpnt.exe",
+    "code.exe",
+    "devenv.exe",
+    "photoshop.exe",
+    "illustrator.exe",
+    "premiere.exe"
+  ],
+  "OVERCLOCK_SETTINGS": {
+    "max_temperature_celsius": 85,
+    "safe_temperature_celsius": 75,
+    "default_increase_mhz": 200,
+    "monitoring_interval_seconds": 5
+  },
+  "POWER_PROFILES": {
+    "gaming": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+    "balanced": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "power_saver": "a1841308-3541-4fab-bc81-f71556f20b4a"
+  }
+}
